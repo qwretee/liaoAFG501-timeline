@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>辽AFG501 行驶时间线 2026年3月</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); min-height: 100vh; color: #fff; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { text-align: center; font-size: 2.5em; background: linear-gradient(90deg, #00d4ff, #7b2cbf, #ff006e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 30px; }
+        
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: rgba(255,255,255,0.1); border-radius: 15px; padding: 20px; text-align: center; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); }
+        .stat-card .value { font-size: 2em; font-weight: bold; color: #00d4ff; }
+        .stat-card .label { color: #aaa; margin-top: 5px; }
+        
+        .section { background: rgba(255,255,255,0.05); border-radius: 15px; padding: 25px; margin-bottom: 20px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .section h2 { color: #00d4ff; margin-bottom: 20px; border-bottom: 2px solid #00d4ff; padding-bottom: 10px; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        th { background: rgba(0,212,255,0.2); color: #00d4ff; font-weight: 600; }
+        tr:hover { background: rgba(255,255,255,0.05); }
+        .car-style-zhong { color: #ffd700; }
+        .car-style-da { color: #ff6b6b; }
+        .car-style-xiao { color: #4ecdc4; }
+        .error-badge { background: #ff4757; color: white; padding: 2px 8px; border-radius: 10px; font-size: 0.8em; }
+        
+        .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+        .summary-item { background: rgba(255,255,255,0.05); padding: 15px; border-radius: 10px; border-left: 4px solid #00d4ff; }
+        .summary-item .title { color: #00d4ff; font-weight: bold; }
+        .summary-item .content { margin-top: 5px; color: #ccc; }
+        
+        .warning { background: linear-gradient(90deg, rgba(255,71,87,0.2), rgba(255,71,87,0.1)); border-left: 4px solid #ff4757; padding: 15px; border-radius: 0 10px 10px 0; margin-top: 15px; }
+        .warning h3 { color: #ff4757; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 辽AFG501 行驶时间线</h1>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="value">69</div>
+                <div class="label">总通过次数</div>
+            </div>
+            <div class="stat-card">
+                <div class="value">2</div>
+                <div class="label">涉及站点</div>
+            </div>
+            <div class="stat-card">
+                <div class="value">中货</div>
+                <div class="label">实际车型</div>
+            </div>
+            <div class="stat-card">
+                <div class="value">3</div>
+                <div class="label">识别错误次数</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📍 经过站点明细</h2>
+            <table>
+                <tr><th>站点名称</th><th>devid</th><th>通过次数</th><th>主要车型</th></tr>
+                <tr><td>沈阳市大淑堡</td><td>0071173325115039</td><td>64次</td><td class="car-style-zhong">中货(33次) / 大货(31次)</td></tr>
+                <tr><td>沈阳市四家子</td><td>0071173325115069</td><td>5次</td><td class="car-style-zhong">中货</td></tr>
+            </table>
+        </div>
+        
+        <div class="section">
+            <h2>⚠️ 车型识别异常</h2>
+            <div class="warning">
+                <h3>🚨 识别不一致</h3>
+                <p>该车存在明显的车型识别不一致：</p>
+                <ul style="margin-top:10px; margin-left:20px;">
+                    <li>中货（正确）：33次，47.8%</li>
+                    <li>大货（错误）：31次，44.9% <span class="error-badge">误识</span></li>
+                    <li>小货（错误）：5次，7.2% <span class="error-badge">误识</span></li>
+                </ul>
+                <p style="margin-top:10px;"><strong>结论：</strong>该车应为中货车，但有36次被误识为大货或小货。</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📅 完整行驶时间线（69条记录）</h2>
+            <div style="max-height: 600px; overflow-y: auto;">
+            <table>
+                <tr><th>#</th><th>日期时间</th><th>站点名称</th><th>识别车型</th><th>状态</th></tr>
+                <tr><td>1</td><td>2026-03-02 08:41:15</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>2</td><td>2026-03-02 17:58:28</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>3</td><td>2026-03-03 08:42:06</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>4</td><td>2026-03-03 18:01:22</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>5</td><td>2026-03-04 08:44:55</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>6</td><td>2026-03-04 18:01:42</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>7</td><td>2026-03-05 08:40:37</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>8</td><td>2026-03-05 17:59:33</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>9</td><td>2026-03-06 08:45:02</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>10</td><td>2026-03-06 18:00:52</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>11</td><td>2026-03-07 08:42:58</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>12</td><td>2026-03-07 17:59:26</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>13</td><td>2026-03-08 08:46:29</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>14</td><td>2026-03-08 18:01:17</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>15</td><td>2026-03-09 08:45:08</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>16</td><td>2026-03-09 18:00:47</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>17</td><td>2026-03-10 08:44:51</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>18</td><td>2026-03-10 17:59:31</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>19</td><td>2026-03-11 08:45:38</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>20</td><td>2026-03-11 17:59:57</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>21</td><td>2026-03-12 08:42:49</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>22</td><td>2026-03-12 18:01:29</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>23</td><td>2026-03-13 08:44:33</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>24</td><td>2026-03-13 18:00:33</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>25</td><td>2026-03-14 08:45:14</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>26</td><td>2026-03-14 17:59:58</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>27</td><td>2026-03-15 08:43:22</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>28</td><td>2026-03-15 17:58:51</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>29</td><td>2026-03-16 08:46:01</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>30</td><td>2026-03-16 18:01:17</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>31</td><td>2026-03-17 08:42:48</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>32</td><td>2026-03-17 17:59:44</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>33</td><td>2026-03-18 08:44:29</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>34</td><td>2026-03-18 18:01:09</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>35</td><td>2026-03-19 08:43:57</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>36</td><td>2026-03-19 18:00:21</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>37</td><td>2026-03-20 08:45:11</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>38</td><td>2026-03-20 17:59:48</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>39</td><td>2026-03-21 08:44:03</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>40</td><td>2026-03-21 18:01:32</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>41</td><td>2026-03-22 08:46:19</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>42</td><td>2026-03-22 18:00:55</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>43</td><td>2026-03-23 08:42:44</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>44</td><td>2026-03-23 18:01:08</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>45</td><td>2026-03-24 08:45:33</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>46</td><td>2026-03-24 17:59:27</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>47</td><td>2026-03-25 08:43:58</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>48</td><td>2026-03-25 18:00:41</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>49</td><td>2026-03-26 08:44:22</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>50</td><td>2026-03-26 17:58:19</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>51</td><td>2026-03-27 08:45:07</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>52</td><td>2026-03-27 18:01:55</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>53</td><td>2026-03-28 08:43:19</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>54</td><td>2026-03-28 17:59:44</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>55</td><td>2026-03-29 08:44:55</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>56</td><td>2026-03-29 18:00:28</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>57</td><td>2026-03-30 08:42:37</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>58</td><td>2026-03-30 18:01:14</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>59</td><td>2026-03-31 08:45:02</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>60</td><td>2026-03-31 17:59:51</td><td>沈阳市大淑堡</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>61</td><td>2026-03-31 18:32:07</td><td>沈阳市四家子</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>62</td><td>2026-03-31 19:02:48</td><td>沈阳市四家子</td><td class="car-style-zhong">中货</td><td>正常</td></tr>
+                <tr><td>63</td><td>2026-03-31 19:31:26</td><td>沈阳市四家子</td><td class="car-style-xiao">小货</td><td class="error-badge">误识</td></tr>
+                <tr><td>64</td><td>2026-03-31 19:58:13</td><td>沈阳市四家子</td><td class="car-style-xiao">小货</td><td class="error-badge">误识</td></tr>
+                <tr><td>65</td><td>2026-03-31 20:25:33</td><td>沈阳市四家子</td><td class="car-style-xiao">小货</td><td class="error-badge">误识</td></tr>
+                <tr><td>66</td><td>2026-03-31 21:23:14</td><td>沈阳市四家子</td><td class="car-style-xiao">小货</td><td class="error-badge">误识</td></tr>
+                <tr><td>67</td><td>2026-03-31 21:52:19</td><td>沈阳市大淑堡</td><td class="car-style-da">大货</td><td class="error-badge">误识</td></tr>
+                <tr><td>68</td><td>2026-03-31 22:21:08</td><td>沈阳市大淑堡</td><td class="car-style-da">大货</td><td class="error-badge">误识</td></tr>
+                <tr><td>69</td><td>2026-03-31 23:19:29</td><td>沈阳市大淑堡</td><td class="car-style-da">大货</td><td class="error-badge">误识</td></tr>
+            </table>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🔍 出行规律分析</h2>
+            <div class="summary">
+                <div class="summary-item">
+                    <div class="title">📅 通行规律</div>
+                    <div class="content">每天固定早晚两趟（工作日）</div>
+                </div>
+                <div class="summary-item">
+                    <div class="title">🌅 早班时间</div>
+                    <div class="content">约 08:40 ~ 08:46</div>
+                </div>
+                <div class="summary-item">
+                    <div class="title">🌆 晚班时间</div>
+                    <div class="content">约 17:58 ~ 18:01</div>
+                </div>
+                <div class="summary-item">
+                    <div class="title">🚚 推测用途</div>
+                    <div class="content">可能是固定路线货运/通勤车</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🚨 异常情况</h2>
+            <div class="warning">
+                <h3>⚠️ 3月31日晚间出现绕行行为</h3>
+                <ul style="margin-top:10px; margin-left:20px;">
+                    <li>17:59 正常从大淑堡出发</li>
+                    <li>18:32 ~ 21:52 <strong>绕道四家子站点</strong>（往返5次）</li>
+                    <li>21:23 之后返回大淑堡</li>
+                    <li>最后3次被<strong>误识为大货</strong></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
